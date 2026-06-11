@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Atividade – Funções JS</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #0d0d0d; color: #e0e0e0; font-family: 'Courier New', monospace; padding: 32px 20px; }
+    h1 { color: #f0c040; font-size: 1.4rem; margin-bottom: 28px; letter-spacing: 1px; }
+    .ex { background: #161616; border-left: 3px solid #f0c040; padding: 16px 20px; margin-bottom: 16px; border-radius: 4px; }
+    .ex h2 { font-size: 0.85rem; color: #f0c040; margin-bottom: 10px; }
+    button { background: #f0c040; color: #0d0d0d; border: none; padding: 7px 18px; cursor: pointer; font-family: inherit; font-weight: bold; border-radius: 3px; font-size: 0.85rem; }
+    button:hover { background: #ffd966; }
+    input { background: #1e1e1e; border: 1px solid #333; color: #e0e0e0; padding: 6px 10px; margin-right: 6px; margin-bottom: 6px; border-radius: 3px; font-family: inherit; width: 90px; }
+    .out { margin-top: 10px; font-size: 0.85rem; color: #90ee90; min-height: 18px; }
+  </style>
+</head>
+<body>
+
+<h1>Atividade – Funções em JavaScript</h1>
+
+<!-- 1 -->
+<div class="ex">
+  <h2>1. Função de boas-vindas</h2>
+  <button onclick="ex1()">Executar</button>
+  <div class="out" id="o1"></div>
+</div>
+
+<!-- 2 -->
+<div class="ex">
+  <h2>2. Soma</h2>
+  <input id="s2a" placeholder="a"><input id="s2b" placeholder="b">
+  <button onclick="ex2()">Calcular</button>
+  <div class="out" id="o2"></div>
+</div>
+
+<!-- 3 -->
+<div class="ex">
+  <h2>3. Subtração</h2>
+  <input id="s3a" placeholder="a"><input id="s3b" placeholder="b">
+  <button onclick="ex3()">Calcular</button>
+  <div class="out" id="o3"></div>
+</div>
+
+<!-- 4 -->
+<div class="ex">
+  <h2>4. Dobro</h2>
+  <input id="s4" placeholder="n">
+  <button onclick="ex4()">Calcular</button>
+  <div class="out" id="o4"></div>
+</div>
+
+<!-- 5 -->
+<div class="ex">
+  <h2>5. Verificação de par</h2>
+  <input id="s5" placeholder="n">
+  <button onclick="ex5()">Verificar</button>
+  <div class="out" id="o5"></div>
+</div>
+
+<!-- 6 -->
+<div class="ex">
+  <h2>6. Saudação personalizada</h2>
+  <input id="s6" placeholder="Nome" style="width:130px;">
+  <button onclick="ex6()">Saudar</button>
+  <div class="out" id="o6"></div>
+</div>
+
+<!-- 7 -->
+<div class="ex">
+  <h2>7. Média</h2>
+  <input id="s7a" placeholder="nota1"><input id="s7b" placeholder="nota2"><input id="s7c" placeholder="nota3">
+  <button onclick="ex7()">Calcular</button>
+  <div class="out" id="o7"></div>
+</div>
+
+<!-- 8 -->
+<div class="ex">
+  <h2>8. Maior número</h2>
+  <input id="s8a" placeholder="a"><input id="s8b" placeholder="b">
+  <button onclick="ex8()">Verificar</button>
+  <div class="out" id="o8"></div>
+</div>
+
+<!-- 9 -->
+<div class="ex">
+  <h2>9. Tabuada</h2>
+  <input id="s9" placeholder="n">
+  <button onclick="ex9()">Gerar</button>
+  <div class="out" id="o9"></div>
+</div>
+
+<!-- 10 -->
+<div class="ex">
+  <h2>10. Fatorial</h2>
+  <input id="s10" placeholder="n">
+  <button onclick="ex10()">Calcular</button>
+  <div class="out" id="o10"></div>
+</div>
+
+<!-- 11 -->
+<div class="ex">
+  <h2>11. Maior de idade</h2>
+  <input id="s11" placeholder="idade">
+  <button onclick="ex11()">Verificar</button>
+  <div class="out" id="o11"></div>
+</div>
+
+<!-- 12 -->
+<div class="ex">
+  <h2>12. Celsius → Fahrenheit</h2>
+  <input id="s12" placeholder="°C">
+  <button onclick="ex12()">Converter</button>
+  <div class="out" id="o12"></div>
+</div>
+
+<!-- 13 -->
+<div class="ex">
+  <h2>13. Contar pares de 1 a N</h2>
+  <input id="s13" placeholder="n">
+  <button onclick="ex13()">Contar</button>
+  <div class="out" id="o13"></div>
+</div>
+
+<!-- 14 -->
+<div class="ex">
+  <h2>14. Número primo</h2>
+  <input id="s14" placeholder="n">
+  <button onclick="ex14()">Verificar</button>
+  <div class="out" id="o14"></div>
+</div>
+
+<!-- 15 -->
+<div class="ex">
+  <h2>15. Raiz quadrada</h2>
+  <input id="s15" placeholder="n">
+  <button onclick="ex15()">Calcular</button>
+  <div class="out" id="o15"></div>
+</div>
+
+<!-- 16 -->
+<div class="ex">
+  <h2>16. Potência</h2>
+  <input id="s16b" placeholder="base"><input id="s16e" placeholder="exp">
+  <button onclick="ex16()">Calcular</button>
+  <div class="out" id="o16"></div>
+</div>
+
+<!-- 17 -->
+<div class="ex">
+  <h2>17. Imprimir 1 a N</h2>
+  <input id="s17" placeholder="n">
+  <button onclick="ex17()">Imprimir</button>
+  <div class="out" id="o17"></div>
+</div>
+
+<!-- 18 -->
+<div class="ex">
+  <h2>18. Somar 1 até N</h2>
+  <input id="s18" placeholder="n">
+  <button onclick="ex18()">Somar</button>
+  <div class="out" id="o18"></div>
+</div>
+
+<!-- 19 -->
+<div class="ex">
+  <h2>19. IMC</h2>
+  <input id="s19p" placeholder="peso(kg)"><input id="s19a" placeholder="altura(m)">
+  <button onclick="ex19()">Calcular</button>
+  <div class="out" id="o19"></div>
+</div>
+
+<!-- 20 -->
+<div class="ex">
+  <h2>20. Menor de três números</h2>
+  <input id="s20a" placeholder="a"><input id="s20b" placeholder="b"><input id="s20c" placeholder="c">
+  <button onclick="ex20()">Verificar</button>
+  <div class="out" id="o20"></div>
+</div>
+
+<script>
+  function show(id, msg) {
+    document.getElementById(id).textContent = msg;
+  }
+
+  // 1
+  function boasVindas() {
+    return "Bem-vindo ao programa!";
+  }
+  function ex1() { show("o1", boasVindas()); }
+
+  // 2
+  function soma(a, b) {
+    return a + b;
+  }
+  function ex2() {
+    const a = Number(document.getElementById("s2a").value);
+    const b = Number(document.getElementById("s2b").value);
+    show("o2", `Resultado: ${soma(a, b)}`);
+  }
+
+  // 3
+  function subtracao(a, b) {
+    return a - b;
+  }
+  function ex3() {
+    const a = Number(document.getElementById("s3a").value);
+    const b = Number(document.getElementById("s3b").value);
+    show("o3", `Resultado: ${subtracao(a, b)}`);
+  }
+
+  // 4
+  function dobro(n) {
+    return n * 2;
+  }
+  function ex4() {
+    const n = Number(document.getElementById("s4").value);
+    show("o4", `Dobro: ${dobro(n)}`);
+  }
+
+  // 5
+  function ePar(n) {
+    return n % 2 === 0;
+  }
+  function ex5() {
+    const n = Number(document.getElementById("s5").value);
+    show("o5", ePar(n) ? `${n} é par → true` : `${n} é ímpar → false`);
+  }
+
+  // 6
+  function saudacao(nome) {
+    return `Olá, ${nome}!`;
+  }
+  function ex6() {
+    const nome = document.getElementById("s6").value;
+    show("o6", saudacao(nome));
+  }
+
+  // 7
+  function media(n1, n2, n3) {
+    return (n1 + n2 + n3) / 3;
+  }
+  function ex7() {
+    const a = Number(document.getElementById("s7a").value);
+    const b = Number(document.getElementById("s7b").value);
+    const c = Number(document.getElementById("s7c").value);
+    show("o7", `Média: ${media(a, b, c).toFixed(2)}`);
+  }
+
+  // 8
+  function maiorNumero(a, b) {
+    return a >= b ? a : b;
+  }
+  function ex8() {
+    const a = Number(document.getElementById("s8a").value);
+    const b = Number(document.getElementById("s8b").value);
+    show("o8", `Maior: ${maiorNumero(a, b)}`);
+  }
+
+  // 9
+  function tabuada(n) {
+    let resultado = "";
+    for (let i = 1; i <= 10; i++) {
+      resultado += `${n} × ${i} = ${n * i}\n`;
+    }
+    return resultado;
+  }
+  function ex9() {
+    const n = Number(document.getElementById("s9").value);
+    document.getElementById("o9").style.whiteSpace = "pre";
+    show("o9", tabuada(n));
+  }
+
+  // 10
+  function fatorial(n) {
+    if (n <= 1) return 1;
+    let resultado = 1;
+    for (let i = 2; i <= n; i++) {
+      resultado *= i;
+    }
+    return resultado;
+  }
+  function ex10() {
+    const n = Number(document.getElementById("s10").value);
+    show("o10", `${n}! = ${fatorial(n)}`);
+  }
+
+  // 11
+  function eMaiorDeIdade(idade) {
+    return idade >= 18;
+  }
+  function ex11() {
+    const idade = Number(document.getElementById("s11").value);
+    show("o11", eMaiorDeIdade(idade) ? `${idade} anos → maior de idade: true` : `${idade} anos → menor de idade: false`);
+  }
+
+  // 12
+  function celsiusParaFahrenheit(c) {
+    return (c * 9 / 5) + 32;
+  }
+  function ex12() {
+    const c = Number(document.getElementById("s12").value);
+    show("o12", `${c}°C = ${celsiusParaFahrenheit(c).toFixed(2)}°F`);
+  }
+
+  // 13
+  function contarPares(n) {
+    let count = 0;
+    for (let i = 1; i <= n; i++) {
+      if (i % 2 === 0) count++;
+    }
+    return count;
+  }
+  function ex13() {
+    const n = Number(document.getElementById("s13").value);
+    show("o13", `Pares de 1 a ${n}: ${contarPares(n)}`);
+  }
+
+  // 14
+  function ePrimo(n) {
+    if (n < 2) return false;
+    for (let i = 2; i <= Math.sqrt(n); i++) {
+      if (n % i === 0) return false;
+    }
+    return true;
+  }
+  function ex14() {
+    const n = Number(document.getElementById("s14").value);
+    show("o14", `${n} é primo: ${ePrimo(n)}`);
+  }
+
+  // 15
+  function raizQuadrada(n) {
+    return Math.sqrt(n);
+  }
+  function ex15() {
+    const n = Number(document.getElementById("s15").value);
+    show("o15", `√${n} = ${raizQuadrada(n).toFixed(4)}`);
+  }
+
+  // 16
+  function potencia(base, expoente) {
+    return Math.pow(base, expoente);
+  }
+  function ex16() {
+    const base = Number(document.getElementById("s16b").value);
+    const exp = Number(document.getElementById("s16e").value);
+    show("o16", `${base}^${exp} = ${potencia(base, exp)}`);
+  }
+
+  // 17
+  function imprimirAteN(n) {
+    let resultado = "";
+    for (let i = 1; i <= n; i++) {
+      resultado += `${i} `;
+    }
+    return resultado.trim();
+  }
+  function ex17() {
+    const n = Number(document.getElementById("s17").value);
+    show("o17", imprimirAteN(n));
+  }
+
+  // 18
+  function somarAteN(n) {
+    let soma = 0;
+    for (let i = 1; i <= n; i++) {
+      soma += i;
+    }
+    return soma;
+  }
+  function ex18() {
+    const n = Number(document.getElementById("s18").value);
+    show("o18", `Soma de 1 até ${n}: ${somarAteN(n)}`);
+  }
+
+  // 19
+  function calcularIMC(peso, altura) {
+    return peso / (altura * altura);
+  }
+  function ex19() {
+    const peso = Number(document.getElementById("s19p").value);
+    const altura = Number(document.getElementById("s19a").value);
+    show("o19", `IMC: ${calcularIMC(peso, altura).toFixed(2)}`);
+  }
+
+  // 20
+  function menorDeTres(a, b, c) {
+    if (a <= b && a <= c) return a;
+    if (b <= a && b <= c) return b;
+    return c;
+  }
+  function ex20() {
+    const a = Number(document.getElementById("s20a").value);
+    const b = Number(document.getElementById("s20b").value);
+    const c = Number(document.getElementById("s20c").value);
+    show("o20", `Menor: ${menorDeTres(a, b, c)}`);
+  }
+</script>
+
+</body>
+</html>
